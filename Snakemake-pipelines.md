@@ -1,0 +1,1 @@
+Snakemake allows to automate analysis pipeline and run it in parallel
